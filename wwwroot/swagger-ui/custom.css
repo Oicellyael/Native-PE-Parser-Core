@@ -1,0 +1,254 @@
+:root {
+    --bg-0: #070b15;
+    --bg-1: #0b1224;
+    --panel: rgba(20, 28, 51, 0.72);
+    --panel-strong: rgba(28, 38, 67, 0.86);
+    --text: #ecf2ff;
+    --text-muted: #9fb1d9;
+    --line: #2b3b65;
+    --accent: #6ee7ff;
+    --accent-2: #7c8cff;
+    --ok: #1fce83;
+    --post: #13c296;
+    --get: #4da3ff;
+    --warn: #f6b84f;
+    --danger: #ff6b7a;
+    --shadow: 0 16px 42px rgba(2, 8, 20, 0.5);
+}
+
+html,
+body,
+.swagger-ui {
+    min-height: 100%;
+    background:
+        radial-gradient(circle at 15% -10%, rgba(124, 140, 255, 0.25), transparent 35%),
+        radial-gradient(circle at 90% 0%, rgba(110, 231, 255, 0.18), transparent 30%),
+        linear-gradient(160deg, var(--bg-0) 0%, var(--bg-1) 80%) !important;
+    color: var(--text) !important;
+    font-family: Inter, Segoe UI, Roboto, Arial, sans-serif !important;
+}
+
+.swagger-ui .wrapper {
+    max-width: 1280px !important;
+}
+
+.swagger-ui .topbar {
+    background: linear-gradient(90deg, #0d1530 0%, #0b1122 100%) !important;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.swagger-ui .topbar::after {
+    content: "SYS SCANNER :: PE ANALYZER";
+    position: absolute;
+    right: 24px;
+    top: 14px;
+    color: #8ea3d8;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+}
+
+.swagger-ui .topbar .download-url-wrapper,
+.swagger-ui .topbar .link,
+.swagger-ui .topbar .url {
+    display: none !important;
+}
+
+.swagger-ui .info {
+    margin: 22px 0 !important;
+    padding: 20px 24px !important;
+    background: var(--panel) !important;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    backdrop-filter: blur(10px);
+    box-shadow: var(--shadow);
+}
+
+.swagger-ui .info .title {
+    color: var(--text) !important;
+    font-size: 34px !important;
+    letter-spacing: 0.01em;
+}
+
+.swagger-ui .info p,
+.swagger-ui .opblock-description-wrapper p,
+.swagger-ui .opblock-title_normal {
+    color: var(--text-muted) !important;
+}
+
+.swagger-ui .scheme-container {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.swagger-ui .opblock-tag {
+    background: transparent !important;
+    color: var(--text) !important;
+    border-bottom: 1px solid var(--line) !important;
+    font-size: 18px !important;
+    letter-spacing: 0.02em;
+}
+
+.swagger-ui .opblock {
+    border: 1px solid var(--line) !important;
+    border-radius: 14px !important;
+    background: var(--panel) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: var(--shadow);
+    margin-bottom: 18px !important;
+    overflow: hidden;
+}
+
+.swagger-ui .opblock .opblock-summary {
+    background: var(--panel-strong) !important;
+    border-bottom: 1px solid #31426f;
+    padding: 10px 14px !important;
+}
+
+.swagger-ui .opblock .opblock-summary-description,
+.swagger-ui .opblock .opblock-summary-path,
+.swagger-ui .opblock .opblock-summary-path__deprecated {
+    color: var(--text) !important;
+}
+
+.swagger-ui .opblock .opblock-summary-method {
+    min-width: 80px !important;
+    border-radius: 999px !important;
+    border: 1px solid transparent !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.04em;
+}
+
+.swagger-ui .opblock.opblock-post .opblock-summary-method {
+    background: rgba(19, 194, 150, 0.16) !important;
+    color: #63f4ca !important;
+    border-color: rgba(19, 194, 150, 0.6) !important;
+}
+
+.swagger-ui .opblock.opblock-get .opblock-summary-method {
+    background: rgba(77, 163, 255, 0.16) !important;
+    color: #8ac4ff !important;
+    border-color: rgba(77, 163, 255, 0.6) !important;
+}
+
+.swagger-ui .responses-inner h4,
+.swagger-ui .responses-inner h5,
+.swagger-ui .response-col_status,
+.swagger-ui .response-col_description,
+.swagger-ui .parameter__name,
+.swagger-ui label {
+    color: var(--text) !important;
+}
+
+.swagger-ui table thead tr td,
+.swagger-ui table thead tr th {
+    color: var(--text) !important;
+    border-bottom: 1px solid #3a4f83 !important;
+}
+
+.swagger-ui table tbody tr td {
+    color: var(--text-muted) !important;
+    border-bottom: 1px solid #26345f !important;
+}
+
+.swagger-ui input,
+.swagger-ui textarea,
+.swagger-ui select {
+    background: #0d152c !important;
+    color: var(--text) !important;
+    border: 1px solid #314474 !important;
+    border-radius: 10px !important;
+}
+
+.swagger-ui .btn {
+    border-radius: 10px !important;
+    border-width: 1px !important;
+    font-weight: 700 !important;
+}
+
+.swagger-ui .btn.try-out__btn {
+    border-color: #4766a9 !important;
+    color: #b9cbf5 !important;
+}
+
+.swagger-ui .btn.execute {
+    background: linear-gradient(90deg, var(--accent) 0%, var(--accent-2) 100%) !important;
+    border-color: transparent !important;
+    color: #07101f !important;
+    box-shadow: 0 8px 20px rgba(110, 231, 255, 0.28);
+}
+
+.swagger-ui .btn.execute:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+}
+
+.swagger-ui .opblock .opblock-section-header {
+    background: linear-gradient(90deg, rgba(21, 47, 62, 0.92) 0%, rgba(18, 63, 54, 0.88) 100%) !important;
+    border-top: 1px solid #2f5b6f !important;
+    border-bottom: 1px solid #2f5b6f !important;
+}
+
+.swagger-ui .opblock .opblock-section-header h4,
+.swagger-ui .opblock .opblock-section-header label {
+    color: #d9f6ff !important;
+}
+
+.swagger-ui .opblock-body {
+    background: linear-gradient(180deg, rgba(14, 23, 45, 0.9) 0%, rgba(10, 19, 37, 0.95) 100%) !important;
+}
+
+.swagger-ui input[type=file] {
+    width: 100% !important;
+    max-width: 520px;
+    padding: 6px 8px !important;
+    border-radius: 12px !important;
+    border: 1px solid #355184 !important;
+    background: #0b1631 !important;
+    color: #dce9ff !important;
+}
+
+.swagger-ui input[type=file]::file-selector-button {
+    margin-right: 12px;
+    border: 1px solid #4a6db0;
+    border-radius: 10px;
+    padding: 7px 12px;
+    background: linear-gradient(90deg, #243d72 0%, #2d4f92 100%);
+    color: #e6eeff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.swagger-ui input[type=file]::file-selector-button:hover {
+    filter: brightness(1.1);
+}
+
+.swagger-ui .btn-group .btn {
+    min-width: 110px;
+    border-radius: 999px !important;
+}
+
+.swagger-ui .btn.cancel {
+    border-color: #4b628f !important;
+    color: #c4d3f4 !important;
+    background: rgba(21, 32, 57, 0.7) !important;
+}
+
+.swagger-ui .btn.clear {
+    border-color: #5f6f94 !important;
+    color: #d2ddfb !important;
+    background: rgba(30, 43, 70, 0.72) !important;
+}
+
+.swagger-ui .opblock .parameter__name.required span {
+    color: #ff8895 !important;
+}
+
+.swagger-ui .highlight-code,
+.swagger-ui pre,
+.swagger-ui .microlight {
+    background: #0a1226 !important;
+    color: #d6e4ff !important;
+    border: 1px solid #293b69;
+    border-radius: 12px;
+}
